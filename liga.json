@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T16:57:06.465Z",
+ "updated": "2026-12-21T16:58:59.348Z",
  "source": "https://www.rlp-tennis.de",
  "player": "Mats Sauer",
  "groups": [
@@ -3371,7 +3371,5 @@
    }
   }
  ],
- "errors": [
-  "https://www.rlp-tennis.de/liga/damen-herren/gruppe/g/2199113.html: fetch failed"
- ]
+ "errors": []
 }

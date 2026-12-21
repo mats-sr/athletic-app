@@ -1,0 +1,3375 @@
+{
+ "updated": "2026-12-21T16:56:01.038Z",
+ "source": "https://www.rlp-tennis.de",
+ "player": "Mats Sauer",
+ "groups": [
+  {
+   "id": "2199113",
+   "url": "https://www.rlp-tennis.de/liga/damen-herren/gruppe/g/2199113.html",
+   "season": "PF 2026",
+   "name": "Herren A-Klasse Gr. 003",
+   "table": [
+    {
+     "rank": 1,
+     "team": "TC Blau-Weiss Herxheim 1",
+     "id": "3541152",
+     "href": "/liga/vereine/verein/mannschaften/mannschaft/v/21710/m/3541152.html",
+     "meet": 7,
+     "pts": [
+      14,
+      0
+     ],
+     "matches": [
+      51,
+      12
+     ],
+     "sets": [
+      106,
+      32
+     ],
+     "games": [
+      660,
+      345
+     ],
+     "up": true,
+     "down": false
+    },
+    {
+     "rank": 2,
+     "team": "TC Weiss-Blau Zweibrücken 2",
+     "id": "3539593",
+     "href": "/liga/vereine/verein/mannschaften/mannschaft/v/23070/m/3539593.html",
+     "meet": 7,
+     "pts": [
+      12,
+      2
+     ],
+     "matches": [
+      38,
+      25
+     ],
+     "sets": [
+      84,
+      54
+     ],
+     "games": [
+      599,
+      429
+     ],
+     "up": false,
+     "down": false
+    },
+    {
+     "rank": 3,
+     "team": "TC Hassloch 1",
+     "id": "3541241",
+     "href": "/liga/vereine/verein/mannschaften/mannschaft/v/21620/m/3541241.html",
+     "meet": 7,
+     "pts": [
+      10,
+      4
+     ],
+     "matches": [
+      47,
+      16
+     ],
+     "sets": [
+      96,
+      37
+     ],
+     "games": [
+      640,
+      351
+     ],
+     "up": false,
+     "down": false
+    },
+    {
+     "rank": 4,
+     "team": "TSV 1978 Hassloch 1",
+     "id": "3541190",
+     "href": "/liga/vereine/verein/mannschaften/mannschaft/v/21630/m/3541190.html",
+     "meet": 7,
+     "pts": [
+      8,
+      6
+     ],
+     "matches": [
+      27,
+      36
+     ],
+     "sets": [
+      57,
+      79
+     ],
+     "games": [
+      396,
+      564
+     ],
+     "up": false,
+     "down": false
+    },
+    {
+     "rank": 5,
+     "team": "SG Kandel/Tennis Südpfalz 1",
+     "id": "3541077",
+     "href": "/liga/vereine/verein/mannschaften/mannschaft/v/21940/m/3541077.html",
+     "meet": 7,
+     "pts": [
+      4,
+      10
+     ],
+     "matches": [
+      25,
+      38
+     ],
+     "sets": [
+      56,
+      80
+     ],
+     "games": [
+      467,
+      605
+     ],
+     "up": false,
+     "down": false
+    },
+    {
+     "rank": 6,
+     "team": "TC Schwarz-Weiss 1896 Landau 2",
+     "id": "3540741",
+     "href": "/liga/vereine/verein/mannschaften/mannschaft/v/22070/m/3540741.html",
+     "meet": 7,
+     "pts": [
+      4,
+      10
+     ],
+     "matches": [
+      21,
+      42
+     ],
+     "sets": [
+      49,
+      94
+     ],
+     "games": [
+      435,
+      660
+     ],
+     "up": false,
+     "down": false
+    },
+    {
+     "rank": 7,
+     "team": "TC Althornbach 1",
+     "id": "3539671",
+     "href": "/liga/vereine/verein/mannschaften/mannschaft/v/21050/m/3539671.html",
+     "meet": 7,
+     "pts": [
+      2,
+      12
+     ],
+     "matches": [
+      26,
+      37
+     ],
+     "sets": [
+      59,
+      77
+     ],
+     "games": [
+      475,
+      516
+     ],
+     "up": false,
+     "down": true
+    },
+    {
+     "rank": 8,
+     "team": "TC Weiss-Rot 1897 Speyer 2",
+     "id": "3541147",
+     "href": "/liga/vereine/verein/mannschaften/mannschaft/v/22840/m/3541147.html",
+     "meet": 7,
+     "pts": [
+      2,
+      12
+     ],
+     "matches": [
+      17,
+      46
+     ],
+     "sets": [
+      42,
+      96
+     ],
+     "games": [
+      415,
+      617
+     ],
+     "up": false,
+     "down": true
+    }
+   ],
+   "schedule": [
+    {
+     "date": "2026-05-03",
+     "time": "10:00",
+     "home": "TC Blau-Weiss Herxheim 1",
+     "homeId": "3541152",
+     "guest": "TC Weiss-Blau Zweibrücken 2",
+     "guestId": "3539593",
+     "wo": false,
+     "matches": [
+      6,
+      3
+     ],
+     "sets": [
+      12,
+      7
+     ],
+     "games": [
+      78,
+      60
+     ],
+     "report": "12596116"
+    },
+    {
+     "date": "2026-05-03",
+     "time": "10:00",
+     "home": "TC Weiss-Rot 1897 Speyer 2",
+     "homeId": "3541147",
+     "guest": "TC Hassloch 1",
+     "guestId": "3541241",
+     "wo": false,
+     "matches": [
+      1,
+      8
+     ],
+     "sets": [
+      3,
+      16
+     ],
+     "games": [
+      57,
+      100
+     ],
+     "report": "12595989"
+    },
+    {
+     "date": "2026-05-03",
+     "time": "10:00",
+     "home": "SG Kandel/Tennis Südpfalz 1",
+     "homeId": "3541077",
+     "guest": "TC Althornbach 1",
+     "guestId": "3539671",
+     "wo": false,
+     "matches": [
+      5,
+      4
+     ],
+     "sets": [
+      10,
+      8
+     ],
+     "games": [
+      76,
+      66
+     ],
+     "report": "12596037"
+    },
+    {
+     "date": "2026-05-03",
+     "time": "10:00",
+     "home": "TSV 1978 Hassloch 1",
+     "homeId": "3541190",
+     "guest": "TC Schwarz-Weiss 1896 Landau 2",
+     "guestId": "3540741",
+     "wo": false,
+     "matches": [
+      8,
+      1
+     ],
+     "sets": [
+      16,
+      3
+     ],
+     "games": [
+      102,
+      50
+     ],
+     "report": "12596036"
+    },
+    {
+     "date": "2026-05-10",
+     "time": "10:00",
+     "home": "TC Althornbach 1",
+     "homeId": "3539671",
+     "guest": "TC Hassloch 1",
+     "guestId": "3541241",
+     "wo": false,
+     "matches": [
+      1,
+      8
+     ],
+     "sets": [
+      3,
+      17
+     ],
+     "games": [
+      30,
+      101
+     ],
+     "report": "12596020"
+    },
+    {
+     "date": "2026-05-10",
+     "time": "10:00",
+     "home": "SG Kandel/Tennis Südpfalz 1",
+     "homeId": "3541077",
+     "guest": "TSV 1978 Hassloch 1",
+     "guestId": "3541190",
+     "wo": false,
+     "matches": [
+      4,
+      5
+     ],
+     "sets": [
+      10,
+      12
+     ],
+     "games": [
+      66,
+      79
+     ],
+     "report": "12596179"
+    },
+    {
+     "date": "2026-05-10",
+     "time": "10:00",
+     "home": "TC Blau-Weiss Herxheim 1",
+     "homeId": "3541152",
+     "guest": "TC Weiss-Rot 1897 Speyer 2",
+     "guestId": "3541147",
+     "wo": false,
+     "matches": [
+      8,
+      1
+     ],
+     "sets": [
+      16,
+      5
+     ],
+     "games": [
+      94,
+      68
+     ],
+     "report": "12596233"
+    },
+    {
+     "date": "2026-05-10",
+     "time": "10:00",
+     "home": "TC Weiss-Blau Zweibrücken 2",
+     "homeId": "3539593",
+     "guest": "TC Schwarz-Weiss 1896 Landau 2",
+     "guestId": "3540741",
+     "wo": false,
+     "matches": [
+      7,
+      2
+     ],
+     "sets": [
+      15,
+      5
+     ],
+     "games": [
+      98,
+      47
+     ],
+     "report": "12595991"
+    },
+    {
+     "date": "2026-05-24",
+     "time": "10:00",
+     "home": "TC Althornbach 1",
+     "homeId": "3539671",
+     "guest": "TC Weiss-Blau Zweibrücken 2",
+     "guestId": "3539593",
+     "wo": false,
+     "matches": [
+      4,
+      5
+     ],
+     "sets": [
+      10,
+      10
+     ],
+     "games": [
+      83,
+      74
+     ],
+     "report": "12596160"
+    },
+    {
+     "date": "2026-05-14",
+     "time": "10:00",
+     "home": "TC Hassloch 1",
+     "homeId": "3541241",
+     "guest": "TC Blau-Weiss Herxheim 1",
+     "guestId": "3541152",
+     "wo": false,
+     "matches": [
+      2,
+      7
+     ],
+     "sets": [
+      5,
+      14
+     ],
+     "games": [
+      61,
+      93
+     ],
+     "report": "12596097"
+    },
+    {
+     "date": "2026-05-14",
+     "time": "10:00",
+     "home": "TSV 1978 Hassloch 1",
+     "homeId": "3541190",
+     "guest": "TC Weiss-Rot 1897 Speyer 2",
+     "guestId": "3541147",
+     "wo": false,
+     "matches": [
+      5,
+      4
+     ],
+     "sets": [
+      11,
+      9
+     ],
+     "games": [
+      77,
+      74
+     ],
+     "report": "12596132"
+    },
+    {
+     "date": "2026-05-14",
+     "time": "10:00",
+     "home": "TC Schwarz-Weiss 1896 Landau 2",
+     "homeId": "3540741",
+     "guest": "SG Kandel/Tennis Südpfalz 1",
+     "guestId": "3541077",
+     "wo": false,
+     "matches": [
+      3,
+      6
+     ],
+     "sets": [
+      7,
+      13
+     ],
+     "games": [
+      79,
+      97
+     ],
+     "report": "12596007"
+    },
+    {
+     "date": "2026-05-17",
+     "time": "10:00",
+     "home": "TC Weiss-Rot 1897 Speyer 2",
+     "homeId": "3541147",
+     "guest": "TC Weiss-Blau Zweibrücken 2",
+     "guestId": "3539593",
+     "wo": false,
+     "matches": [
+      2,
+      7
+     ],
+     "sets": [
+      4,
+      15
+     ],
+     "games": [
+      42,
+      97
+     ],
+     "report": "12596076"
+    },
+    {
+     "date": "2026-05-17",
+     "time": "10:00",
+     "home": "TC Schwarz-Weiss 1896 Landau 2",
+     "homeId": "3540741",
+     "guest": "TC Blau-Weiss Herxheim 1",
+     "guestId": "3541152",
+     "wo": false,
+     "matches": [
+      3,
+      6
+     ],
+     "sets": [
+      7,
+      15
+     ],
+     "games": [
+      57,
+      97
+     ],
+     "report": "12595968"
+    },
+    {
+     "date": "2026-05-17",
+     "time": "10:00",
+     "home": "TC Hassloch 1",
+     "homeId": "3541241",
+     "guest": "SG Kandel/Tennis Südpfalz 1",
+     "guestId": "3541077",
+     "wo": false,
+     "matches": [
+      7,
+      2
+     ],
+     "sets": [
+      14,
+      4
+     ],
+     "games": [
+      101,
+      42
+     ],
+     "report": "12596171"
+    },
+    {
+     "date": "2026-05-17",
+     "time": "10:00",
+     "home": "TSV 1978 Hassloch 1",
+     "homeId": "3541190",
+     "guest": "TC Althornbach 1",
+     "guestId": "3539671",
+     "wo": false,
+     "matches": [
+      5,
+      4
+     ],
+     "sets": [
+      10,
+      9
+     ],
+     "games": [
+      78,
+      71
+     ],
+     "report": "12596156"
+    },
+    {
+     "date": "2026-05-31",
+     "time": "10:00",
+     "home": "TC Weiss-Blau Zweibrücken 2",
+     "homeId": "3539593",
+     "guest": "TSV 1978 Hassloch 1",
+     "guestId": "3541190",
+     "wo": false,
+     "matches": [
+      5,
+      4
+     ],
+     "sets": [
+      12,
+      8
+     ],
+     "games": [
+      87,
+      53
+     ],
+     "report": "12596029"
+    },
+    {
+     "date": "2026-05-31",
+     "time": "10:00",
+     "home": "SG Kandel/Tennis Südpfalz 1",
+     "homeId": "3541077",
+     "guest": "TC Blau-Weiss Herxheim 1",
+     "guestId": "3541152",
+     "wo": false,
+     "matches": [
+      2,
+      7
+     ],
+     "sets": [
+      5,
+      14
+     ],
+     "games": [
+      58,
+      88
+     ],
+     "report": "12596035"
+    },
+    {
+     "date": "2026-05-31",
+     "time": "10:00",
+     "home": "TC Althornbach 1",
+     "homeId": "3539671",
+     "guest": "TC Weiss-Rot 1897 Speyer 2",
+     "guestId": "3541147",
+     "wo": true,
+     "matches": [
+      9,
+      0
+     ],
+     "sets": [
+      18,
+      0
+     ],
+     "games": [
+      108,
+      0
+     ],
+     "report": "12596206"
+    },
+    {
+     "date": "2026-05-31",
+     "time": "10:00",
+     "home": "TC Hassloch 1",
+     "homeId": "3541241",
+     "guest": "TC Schwarz-Weiss 1896 Landau 2",
+     "guestId": "3540741",
+     "wo": false,
+     "matches": [
+      9,
+      0
+     ],
+     "sets": [
+      18,
+      1
+     ],
+     "games": [
+      107,
+      40
+     ],
+     "report": "12596051"
+    },
+    {
+     "date": "2026-06-14",
+     "time": "10:00",
+     "home": "TSV 1978 Hassloch 1",
+     "homeId": "3541190",
+     "guest": "TC Hassloch 1",
+     "guestId": "3541241",
+     "wo": false,
+     "matches": [
+      0,
+      9
+     ],
+     "sets": [
+      0,
+      18
+     ],
+     "games": [
+      7,
+      108
+     ],
+     "report": "12596147"
+    },
+    {
+     "date": "2026-06-14",
+     "time": "10:00",
+     "home": "TC Weiss-Blau Zweibrücken 2",
+     "homeId": "3539593",
+     "guest": "SG Kandel/Tennis Südpfalz 1",
+     "guestId": "3541077",
+     "wo": false,
+     "matches": [
+      6,
+      3
+     ],
+     "sets": [
+      13,
+      7
+     ],
+     "games": [
+      101,
+      64
+     ],
+     "report": "12595976"
+    },
+    {
+     "date": "2026-06-14",
+     "time": "10:00",
+     "home": "TC Blau-Weiss Herxheim 1",
+     "homeId": "3541152",
+     "guest": "TC Althornbach 1",
+     "guestId": "3539671",
+     "wo": false,
+     "matches": [
+      8,
+      1
+     ],
+     "sets": [
+      17,
+      3
+     ],
+     "games": [
+      102,
+      41
+     ],
+     "report": "12595962"
+    },
+    {
+     "date": "2026-06-14",
+     "time": "10:00",
+     "home": "TC Weiss-Rot 1897 Speyer 2",
+     "homeId": "3541147",
+     "guest": "TC Schwarz-Weiss 1896 Landau 2",
+     "guestId": "3540741",
+     "wo": false,
+     "matches": [
+      3,
+      6
+     ],
+     "sets": [
+      9,
+      13
+     ],
+     "games": [
+      83,
+      77
+     ],
+     "report": "12595952"
+    },
+    {
+     "date": "2026-08-23",
+     "time": "10:00",
+     "home": "TC Hassloch 1",
+     "homeId": "3541241",
+     "guest": "TC Weiss-Blau Zweibrücken 2",
+     "guestId": "3539593",
+     "wo": false,
+     "matches": [
+      4,
+      5
+     ],
+     "sets": [
+      8,
+      12
+     ],
+     "games": [
+      62,
+      82
+     ],
+     "report": "12596113"
+    },
+    {
+     "date": "2026-08-30",
+     "time": "10:00",
+     "home": "TC Blau-Weiss Herxheim 1",
+     "homeId": "3541152",
+     "guest": "TSV 1978 Hassloch 1",
+     "guestId": "3541190",
+     "wo": true,
+     "matches": [
+      9,
+      0
+     ],
+     "sets": [
+      18,
+      0
+     ],
+     "games": [
+      108,
+      0
+     ],
+     "report": "12596062"
+    },
+    {
+     "date": "2026-06-21",
+     "time": "10:00",
+     "home": "TC Weiss-Rot 1897 Speyer 2",
+     "homeId": "3541147",
+     "guest": "SG Kandel/Tennis Südpfalz 1",
+     "guestId": "3541077",
+     "wo": false,
+     "matches": [
+      6,
+      3
+     ],
+     "sets": [
+      12,
+      7
+     ],
+     "games": [
+      91,
+      64
+     ],
+     "report": "12596201"
+    },
+    {
+     "date": "2026-08-30",
+     "time": "10:00",
+     "home": "TC Schwarz-Weiss 1896 Landau 2",
+     "homeId": "3540741",
+     "guest": "TC Althornbach 1",
+     "guestId": "3539671",
+     "wo": false,
+     "matches": [
+      6,
+      3
+     ],
+     "sets": [
+      13,
+      8
+     ],
+     "games": [
+      85,
+      76
+     ],
+     "report": "12596183"
+    }
+   ],
+   "team": "TC Weiss-Blau Zweibrücken 2",
+   "teamId": "3539593",
+   "roster": [
+    {
+     "rank": 5,
+     "lk": 4,
+     "name": "Pietro Genovese",
+     "single": [
+      0,
+      0
+     ],
+     "double": [
+      0,
+      0
+     ]
+    },
+    {
+     "rank": 6,
+     "lk": 6.2,
+     "name": "Michael Betz",
+     "single": [
+      0,
+      1
+     ],
+     "double": [
+      0,
+      0
+     ]
+    },
+    {
+     "rank": 7,
+     "lk": 7,
+     "name": "Max Marriott-Clarke",
+     "single": [
+      0,
+      0
+     ],
+     "double": [
+      0,
+      0
+     ]
+    },
+    {
+     "rank": 8,
+     "lk": 7,
+     "name": "Jens Becker",
+     "single": [
+      0,
+      0
+     ],
+     "double": [
+      1,
+      0
+     ]
+    },
+    {
+     "rank": 9,
+     "lk": 7.2,
+     "name": "Facundo Hanni Elias",
+     "single": [
+      0,
+      0
+     ],
+     "double": [
+      0,
+      0
+     ]
+    },
+    {
+     "rank": 10,
+     "lk": 7.4,
+     "name": "Andreas Röhe",
+     "single": [
+      0,
+      0
+     ],
+     "double": [
+      0,
+      1
+     ]
+    },
+    {
+     "rank": 11,
+     "lk": 7.9,
+     "name": "Stipan Madzar",
+     "single": [
+      0,
+      0
+     ],
+     "double": [
+      0,
+      0
+     ]
+    },
+    {
+     "rank": 12,
+     "lk": 8.1,
+     "name": "Mathias Wanner",
+     "single": [
+      0,
+      0
+     ],
+     "double": [
+      0,
+      0
+     ]
+    },
+    {
+     "rank": 13,
+     "lk": 9.4,
+     "name": "Aaron Lawinger",
+     "single": [
+      0,
+      7
+     ],
+     "double": [
+      4,
+      2
+     ]
+    },
+    {
+     "rank": 14,
+     "lk": 9.5,
+     "name": "Gerd Jegodzinski",
+     "single": [
+      1,
+      0
+     ],
+     "double": [
+      0,
+      1
+     ]
+    },
+    {
+     "rank": 15,
+     "lk": 11.2,
+     "name": "Rainer Redinger",
+     "single": [
+      0,
+      0
+     ],
+     "double": [
+      0,
+      0
+     ]
+    },
+    {
+     "rank": 16,
+     "lk": 11.9,
+     "name": "Noah Nagel",
+     "single": [
+      0,
+      0
+     ],
+     "double": [
+      0,
+      0
+     ]
+    },
+    {
+     "rank": 17,
+     "lk": 12.6,
+     "name": "Nico Loreth",
+     "single": [
+      0,
+      0
+     ],
+     "double": [
+      0,
+      0
+     ]
+    },
+    {
+     "rank": 18,
+     "lk": 12.7,
+     "name": "Gianluca Papa",
+     "single": [
+      0,
+      0
+     ],
+     "double": [
+      0,
+      0
+     ]
+    },
+    {
+     "rank": 19,
+     "lk": 13.9,
+     "name": "Heiko Vedder",
+     "single": [
+      0,
+      0
+     ],
+     "double": [
+      0,
+      0
+     ]
+    },
+    {
+     "rank": 20,
+     "lk": 14,
+     "name": "Mats Sauer",
+     "single": [
+      2,
+      3
+     ],
+     "double": [
+      3,
+      1
+     ]
+    },
+    {
+     "rank": 21,
+     "lk": 14,
+     "name": "Philip Ellrich",
+     "single": [
+      0,
+      0
+     ],
+     "double": [
+      0,
+      0
+     ]
+    },
+    {
+     "rank": 22,
+     "lk": 14,
+     "name": "Linus Reister",
+     "single": [
+      2,
+      3
+     ],
+     "double": [
+      4,
+      2
+     ]
+    },
+    {
+     "rank": 23,
+     "lk": 14.5,
+     "name": "Justin Graf",
+     "single": [
+      0,
+      0
+     ],
+     "double": [
+      0,
+      0
+     ]
+    },
+    {
+     "rank": 24,
+     "lk": 15.1,
+     "name": "Fynn Freyler",
+     "single": [
+      4,
+      2
+     ],
+     "double": [
+      5,
+      1
+     ]
+    },
+    {
+     "rank": 25,
+     "lk": 15.4,
+     "name": "Lenny Weinmann",
+     "single": [
+      6,
+      1
+     ],
+     "double": [
+      7,
+      1
+     ]
+    },
+    {
+     "rank": 26,
+     "lk": 17.7,
+     "name": "Thorsten Stark",
+     "single": [
+      0,
+      0
+     ],
+     "double": [
+      0,
+      0
+     ]
+    },
+    {
+     "rank": 27,
+     "lk": 17.8,
+     "name": "Serhii Yanevych",
+     "single": [
+      0,
+      0
+     ],
+     "double": [
+      0,
+      0
+     ]
+    },
+    {
+     "rank": 28,
+     "lk": 18,
+     "name": "Luka Savic",
+     "single": [
+      0,
+      2
+     ],
+     "double": [
+      0,
+      1
+     ]
+    }
+   ],
+   "reports": {
+    "12595976": {
+     "singles": [
+      {
+       "home": [
+        {
+         "name": "Lakshya Gupta",
+         "lk": 2.5,
+         "pos": 1,
+         "unknown": false
+        }
+       ],
+       "guest": [
+        {
+         "name": "Jonas Schoof",
+         "lk": 4.1,
+         "pos": 1,
+         "unknown": false
+        }
+       ],
+       "sets": [
+        [
+         6,
+         3
+        ],
+        [
+         6,
+         3
+        ]
+       ],
+       "wo": false,
+       "win": "home"
+      },
+      {
+       "home": [
+        {
+         "name": "Aaron Lawinger",
+         "lk": 9.4,
+         "pos": 2,
+         "unknown": false
+        }
+       ],
+       "guest": [
+        {
+         "name": "Henrik Schoof",
+         "lk": 8.9,
+         "pos": 2,
+         "unknown": false
+        }
+       ],
+       "sets": [
+        [
+         4,
+         6
+        ],
+        [
+         2,
+         6
+        ]
+       ],
+       "wo": false,
+       "win": "guest"
+      },
+      {
+       "home": [
+        {
+         "name": "Mats Sauer",
+         "lk": 14,
+         "pos": 3,
+         "unknown": false
+        }
+       ],
+       "guest": [
+        {
+         "name": "David Ill",
+         "lk": 9.1,
+         "pos": 3,
+         "unknown": false
+        }
+       ],
+       "sets": [
+        [
+         5,
+         7
+        ],
+        [
+         5,
+         7
+        ]
+       ],
+       "wo": false,
+       "win": "guest"
+      },
+      {
+       "home": [
+        {
+         "name": "Linus Reister",
+         "lk": 14,
+         "pos": 4,
+         "unknown": false
+        }
+       ],
+       "guest": [
+        {
+         "name": "Joshua Ill",
+         "lk": 15.6,
+         "pos": 4,
+         "unknown": false
+        }
+       ],
+       "sets": [
+        [
+         6,
+         1
+        ],
+        [
+         6,
+         1
+        ]
+       ],
+       "wo": false,
+       "win": "home"
+      },
+      {
+       "home": [
+        {
+         "name": "Fynn Freyler",
+         "lk": 15.1,
+         "pos": 5,
+         "unknown": false
+        }
+       ],
+       "guest": [
+        {
+         "name": "Timm Bennewitz",
+         "lk": 16.5,
+         "pos": 5,
+         "unknown": false
+        }
+       ],
+       "sets": [
+        [
+         6,
+         1
+        ],
+        [
+         6,
+         1
+        ]
+       ],
+       "wo": false,
+       "win": "home"
+      },
+      {
+       "home": [
+        {
+         "name": "Lenny Weinmann",
+         "lk": 15.4,
+         "pos": 6,
+         "unknown": false
+        }
+       ],
+       "guest": [
+        {
+         "name": "Lars Knötig",
+         "lk": 17.3,
+         "pos": 6,
+         "unknown": false
+        }
+       ],
+       "sets": [
+        [
+         6,
+         0
+        ],
+        [
+         6,
+         0
+        ]
+       ],
+       "wo": false,
+       "win": "home"
+      }
+     ],
+     "doubles": [
+      {
+       "home": [
+        {
+         "name": "Mats Sauer",
+         "lk": 14,
+         "pos": 3,
+         "unknown": false
+        },
+        {
+         "name": "Linus Reister",
+         "lk": 14,
+         "pos": 4,
+         "unknown": false
+        }
+       ],
+       "guest": [
+        {
+         "name": "Henrik Schoof",
+         "lk": 8.9,
+         "pos": 2,
+         "unknown": false
+        },
+        {
+         "name": "Timm Bennewitz",
+         "lk": 16.5,
+         "pos": 5,
+         "unknown": false
+        }
+       ],
+       "sets": [
+        [
+         6,
+         7
+        ],
+        [
+         7,
+         6
+        ],
+        [
+         13,
+         11
+        ]
+       ],
+       "wo": false,
+       "win": "home"
+      },
+      {
+       "home": [
+        {
+         "name": "Lakshya Gupta",
+         "lk": 2.5,
+         "pos": 1,
+         "unknown": false
+        },
+        {
+         "name": "Lenny Weinmann",
+         "lk": 15.4,
+         "pos": 6,
+         "unknown": false
+        }
+       ],
+       "guest": [
+        {
+         "name": "David Ill",
+         "lk": 9.1,
+         "pos": 3,
+         "unknown": false
+        },
+        {
+         "name": "Joshua Ill",
+         "lk": 15.6,
+         "pos": 4,
+         "unknown": false
+        }
+       ],
+       "sets": [
+        [
+         6,
+         1
+        ],
+        [
+         6,
+         2
+        ]
+       ],
+       "wo": false,
+       "win": "home"
+      },
+      {
+       "home": [
+        {
+         "name": "Andreas Röhe",
+         "lk": 7.4,
+         "pos": 2,
+         "unknown": false
+        },
+        {
+         "name": "Fynn Freyler",
+         "lk": 15.1,
+         "pos": 5,
+         "unknown": false
+        }
+       ],
+       "guest": [
+        {
+         "name": "Jonas Schoof",
+         "lk": 4.1,
+         "pos": 1,
+         "unknown": false
+        },
+        {
+         "name": "Lars Knötig",
+         "lk": 17.3,
+         "pos": 6,
+         "unknown": false
+        }
+       ],
+       "sets": [
+        [
+         7,
+         5
+        ],
+        [
+         4,
+         6
+        ],
+        [
+         7,
+         10
+        ]
+       ],
+       "wo": false,
+       "win": "guest"
+      }
+     ]
+    },
+    "12595991": {
+     "singles": [
+      {
+       "home": [
+        {
+         "name": "Lakshya Gupta",
+         "lk": 2.5,
+         "pos": 1,
+         "unknown": false
+        }
+       ],
+       "guest": [
+        {
+         "name": "Linus Leon Schumacher",
+         "lk": 10.8,
+         "pos": 1,
+         "unknown": false
+        }
+       ],
+       "sets": [
+        [
+         6,
+         0
+        ],
+        [
+         6,
+         1
+        ]
+       ],
+       "wo": false,
+       "win": "home"
+      },
+      {
+       "home": [
+        {
+         "name": "Jorge Robinson Solis",
+         "lk": 2,
+         "pos": 2,
+         "unknown": false
+        }
+       ],
+       "guest": [
+        {
+         "name": "Erik Mund",
+         "lk": 12.4,
+         "pos": 2,
+         "unknown": false
+        }
+       ],
+       "sets": [
+        [
+         6,
+         0
+        ],
+        [
+         6,
+         1
+        ]
+       ],
+       "wo": false,
+       "win": "home"
+      },
+      {
+       "home": [
+        {
+         "name": "Aaron Lawinger",
+         "lk": 9.4,
+         "pos": 3,
+         "unknown": false
+        }
+       ],
+       "guest": [
+        {
+         "name": "Johannes Schweizer",
+         "lk": 13.2,
+         "pos": 3,
+         "unknown": false
+        }
+       ],
+       "sets": [
+        [
+         6,
+         2
+        ],
+        [
+         2,
+         6
+        ],
+        [
+         7,
+         10
+        ]
+       ],
+       "wo": false,
+       "win": "guest"
+      },
+      {
+       "home": [
+        {
+         "name": "Mats Sauer",
+         "lk": 14,
+         "pos": 4,
+         "unknown": false
+        }
+       ],
+       "guest": [
+        {
+         "name": "Ferdinand Daum",
+         "lk": 14.6,
+         "pos": 4,
+         "unknown": false
+        }
+       ],
+       "sets": [
+        [
+         6,
+         2
+        ],
+        [
+         6,
+         1
+        ]
+       ],
+       "wo": false,
+       "win": "home"
+      },
+      {
+       "home": [
+        {
+         "name": "Linus Reister",
+         "lk": 14,
+         "pos": 5,
+         "unknown": false
+        }
+       ],
+       "guest": [
+        {
+         "name": "Nicklas Theobald",
+         "lk": 15.2,
+         "pos": 5,
+         "unknown": false
+        }
+       ],
+       "sets": [
+        [
+         4,
+         6
+        ],
+        [
+         6,
+         7
+        ]
+       ],
+       "wo": false,
+       "win": "guest"
+      },
+      {
+       "home": [
+        {
+         "name": "Lenny Weinmann",
+         "lk": 15.4,
+         "pos": 6,
+         "unknown": false
+        }
+       ],
+       "guest": [
+        {
+         "name": "Loris Bauer",
+         "lk": 16,
+         "pos": 6,
+         "unknown": false
+        }
+       ],
+       "sets": [
+        [
+         6,
+         3
+        ],
+        [
+         7,
+         5
+        ]
+       ],
+       "wo": false,
+       "win": "home"
+      }
+     ],
+     "doubles": [
+      {
+       "home": [
+        {
+         "name": "Lakshya Gupta",
+         "lk": 2.5,
+         "pos": 1,
+         "unknown": false
+        },
+        {
+         "name": "Lenny Weinmann",
+         "lk": 15.4,
+         "pos": 6,
+         "unknown": false
+        }
+       ],
+       "guest": [
+        {
+         "name": "Erik Mund",
+         "lk": 12.4,
+         "pos": 2,
+         "unknown": false
+        },
+        {
+         "name": "Johannes Schweizer",
+         "lk": 13.2,
+         "pos": 3,
+         "unknown": false
+        }
+       ],
+       "sets": [
+        [
+         6,
+         1
+        ],
+        [
+         6,
+         0
+        ]
+       ],
+       "wo": false,
+       "win": "home"
+      },
+      {
+       "home": [
+        {
+         "name": "Jorge Robinson Solis",
+         "lk": 2,
+         "pos": 2,
+         "unknown": false
+        },
+        {
+         "name": "Linus Reister",
+         "lk": 14,
+         "pos": 5,
+         "unknown": false
+        }
+       ],
+       "guest": [
+        {
+         "name": "Linus Leon Schumacher",
+         "lk": 10.8,
+         "pos": 1,
+         "unknown": false
+        },
+        {
+         "name": "Ferdinand Daum",
+         "lk": 14.6,
+         "pos": 4,
+         "unknown": false
+        }
+       ],
+       "sets": [
+        [
+         6,
+         1
+        ],
+        [
+         6,
+         0
+        ]
+       ],
+       "wo": false,
+       "win": "home"
+      },
+      {
+       "home": [
+        {
+         "name": "Aaron Lawinger",
+         "lk": 9.4,
+         "pos": 3,
+         "unknown": false
+        },
+        {
+         "name": "Mats Sauer",
+         "lk": 14,
+         "pos": 4,
+         "unknown": false
+        }
+       ],
+       "guest": [
+        {
+         "name": "Nicklas Theobald",
+         "lk": 15.2,
+         "pos": 5,
+         "unknown": false
+        },
+        {
+         "name": "Loris Bauer",
+         "lk": 16,
+         "pos": 6,
+         "unknown": false
+        }
+       ],
+       "sets": [
+        [
+         0,
+         6
+        ],
+        [
+         6,
+         4
+        ],
+        [
+         10,
+         3
+        ]
+       ],
+       "wo": false,
+       "win": "home"
+      }
+     ]
+    },
+    "12596029": {
+     "singles": [
+      {
+       "home": [
+        {
+         "name": "Lakshya Gupta",
+         "lk": 2.5,
+         "pos": 1,
+         "unknown": false
+        }
+       ],
+       "guest": [
+        {
+         "name": "Cedric Hener",
+         "lk": 7.5,
+         "pos": 1,
+         "unknown": false
+        }
+       ],
+       "sets": [
+        [
+         6,
+         1
+        ],
+        [
+         6,
+         0
+        ]
+       ],
+       "wo": false,
+       "win": "home"
+      },
+      {
+       "home": [
+        {
+         "name": "Mao Poels",
+         "lk": 2,
+         "pos": 2,
+         "unknown": false
+        }
+       ],
+       "guest": [
+        {
+         "name": "Jan Scheller",
+         "lk": 8.6,
+         "pos": 2,
+         "unknown": false
+        }
+       ],
+       "sets": [
+        [
+         6,
+         0
+        ],
+        [
+         6,
+         0
+        ]
+       ],
+       "wo": false,
+       "win": "home"
+      },
+      {
+       "home": [
+        {
+         "name": "Aaron Lawinger",
+         "lk": 9.4,
+         "pos": 3,
+         "unknown": false
+        }
+       ],
+       "guest": [
+        {
+         "name": "Björn Stransky",
+         "lk": 9.3,
+         "pos": 3,
+         "unknown": false
+        }
+       ],
+       "sets": [
+        [
+         2,
+         6
+        ],
+        [
+         3,
+         6
+        ]
+       ],
+       "wo": false,
+       "win": "guest"
+      },
+      {
+       "home": [
+        {
+         "name": "Mats Sauer",
+         "lk": 14,
+         "pos": 4,
+         "unknown": false
+        }
+       ],
+       "guest": [
+        {
+         "name": "Lucas Weiss",
+         "lk": 9.5,
+         "pos": 4,
+         "unknown": false
+        }
+       ],
+       "sets": [
+        [
+         6,
+         7
+        ],
+        [
+         0,
+         6
+        ]
+       ],
+       "wo": false,
+       "win": "guest"
+      },
+      {
+       "home": [
+        {
+         "name": "Fynn Freyler",
+         "lk": 15.1,
+         "pos": 5,
+         "unknown": false
+        }
+       ],
+       "guest": [
+        {
+         "name": "Dominic Scheuermann-Haggenmüller",
+         "lk": 13.4,
+         "pos": 5,
+         "unknown": false
+        }
+       ],
+       "sets": [
+        [
+         1,
+         6
+        ],
+        [
+         6,
+         2
+        ],
+        [
+         4,
+         10
+        ]
+       ],
+       "wo": false,
+       "win": "guest"
+      },
+      {
+       "home": [
+        {
+         "name": "Lenny Weinmann",
+         "lk": 15.4,
+         "pos": 6,
+         "unknown": false
+        }
+       ],
+       "guest": [
+        {
+         "name": "Marius Weiss",
+         "lk": 17.6,
+         "pos": 6,
+         "unknown": false
+        }
+       ],
+       "sets": [
+        [
+         6,
+         1
+        ],
+        [
+         6,
+         2
+        ]
+       ],
+       "wo": false,
+       "win": "home"
+      }
+     ],
+     "doubles": [
+      {
+       "home": [
+        {
+         "name": "Lakshya Gupta",
+         "lk": 2.5,
+         "pos": 1,
+         "unknown": false
+        },
+        {
+         "name": "Lenny Weinmann",
+         "lk": 15.4,
+         "pos": 6,
+         "unknown": false
+        }
+       ],
+       "guest": [
+        {
+         "name": "Cedric Hener",
+         "lk": 7.5,
+         "pos": 1,
+         "unknown": false
+        },
+        {
+         "name": "Björn Stransky",
+         "lk": 9.3,
+         "pos": 3,
+         "unknown": false
+        }
+       ],
+       "sets": [
+        [
+         6,
+         1
+        ],
+        [
+         6,
+         3
+        ]
+       ],
+       "wo": false,
+       "win": "home"
+      },
+      {
+       "home": [
+        {
+         "name": "Mao Poels",
+         "lk": 2,
+         "pos": 2,
+         "unknown": false
+        },
+        {
+         "name": "Fynn Freyler",
+         "lk": 15.1,
+         "pos": 5,
+         "unknown": false
+        }
+       ],
+       "guest": [
+        {
+         "name": "Jan Scheller",
+         "lk": 8.6,
+         "pos": 2,
+         "unknown": false
+        },
+        {
+         "name": "Lucas Weiss",
+         "lk": 9.5,
+         "pos": 4,
+         "unknown": false
+        }
+       ],
+       "sets": [
+        [
+         6,
+         2
+        ],
+        [
+         6,
+         1
+        ]
+       ],
+       "wo": false,
+       "win": "home"
+      },
+      {
+       "home": [
+        {
+         "name": "Aaron Lawinger",
+         "lk": 9.4,
+         "pos": 3,
+         "unknown": false
+        },
+        {
+         "name": "Linus Reister",
+         "lk": 14,
+         "pos": 4,
+         "unknown": false
+        }
+       ],
+       "guest": [
+        {
+         "name": "Tobias Honacker",
+         "lk": 10.8,
+         "pos": 5,
+         "unknown": false
+        },
+        {
+         "name": "Dominic Scheuermann-Haggenmüller",
+         "lk": 13.4,
+         "pos": 6,
+         "unknown": false
+        }
+       ],
+       "sets": [
+        [
+         6,
+         1
+        ],
+        [
+         3,
+         6
+        ],
+        [
+         4,
+         10
+        ]
+       ],
+       "wo": false,
+       "win": "guest"
+      }
+     ]
+    },
+    "12596076": {
+     "singles": [
+      {
+       "home": [
+        {
+         "name": "Lukas Steigleiter",
+         "lk": 8,
+         "pos": 1,
+         "unknown": false
+        }
+       ],
+       "guest": [
+        {
+         "name": "Lakshya Gupta",
+         "lk": 2.5,
+         "pos": 1,
+         "unknown": false
+        }
+       ],
+       "sets": [
+        [
+         3,
+         6
+        ],
+        [
+         2,
+         6
+        ]
+       ],
+       "wo": false,
+       "win": "guest"
+      },
+      {
+       "home": [
+        {
+         "name": "Marcel Golfier",
+         "lk": 9.9,
+         "pos": 2,
+         "unknown": false
+        }
+       ],
+       "guest": [
+        {
+         "name": "Aaron Lawinger",
+         "lk": 9.4,
+         "pos": 2,
+         "unknown": false
+        }
+       ],
+       "sets": [
+        [
+         6,
+         3
+        ],
+        [
+         6,
+         0
+        ]
+       ],
+       "wo": false,
+       "win": "home"
+      },
+      {
+       "home": [
+        {
+         "name": "Max Wiedemann",
+         "lk": 13.6,
+         "pos": 3,
+         "unknown": false
+        }
+       ],
+       "guest": [
+        {
+         "name": "Mats Sauer",
+         "lk": 14,
+         "pos": 3,
+         "unknown": false
+        }
+       ],
+       "sets": [
+        [
+         1,
+         6
+        ],
+        [
+         1,
+         6
+        ]
+       ],
+       "wo": false,
+       "win": "guest"
+      },
+      {
+       "home": [
+        {
+         "name": "Tim Sturm",
+         "lk": 14.3,
+         "pos": 4,
+         "unknown": false
+        }
+       ],
+       "guest": [
+        {
+         "name": "Linus Reister",
+         "lk": 14,
+         "pos": 4,
+         "unknown": false
+        }
+       ],
+       "sets": [
+        [
+         6,
+         7
+        ],
+        [
+         1,
+         6
+        ]
+       ],
+       "wo": false,
+       "win": "guest"
+      },
+      {
+       "home": [
+        {
+         "name": "Jan Beyler",
+         "lk": 22.4,
+         "pos": 5,
+         "unknown": false
+        }
+       ],
+       "guest": [
+        {
+         "name": "Fynn Freyler",
+         "lk": 15.1,
+         "pos": 5,
+         "unknown": false
+        }
+       ],
+       "sets": [
+        [
+         1,
+         6
+        ],
+        [
+         2,
+         6
+        ]
+       ],
+       "wo": false,
+       "win": "guest"
+      },
+      {
+       "home": [
+        {
+         "name": "Aeneas Troiannos",
+         "lk": 22,
+         "pos": 6,
+         "unknown": false
+        }
+       ],
+       "guest": [
+        {
+         "name": "Lenny Weinmann",
+         "lk": 15.4,
+         "pos": 6,
+         "unknown": false
+        }
+       ],
+       "sets": [
+        [
+         0,
+         6
+        ],
+        [
+         0,
+         6
+        ]
+       ],
+       "wo": false,
+       "win": "guest"
+      }
+     ],
+     "doubles": [
+      {
+       "home": [
+        {
+         "name": "Lukas Steigleiter",
+         "lk": 8,
+         "pos": 1,
+         "unknown": false
+        },
+        {
+         "name": "Marcel Golfier",
+         "lk": 9.9,
+         "pos": 2,
+         "unknown": false
+        }
+       ],
+       "guest": [
+        {
+         "name": "Lakshya Gupta",
+         "lk": 2.5,
+         "pos": 1,
+         "unknown": false
+        },
+        {
+         "name": "Lenny Weinmann",
+         "lk": 15.4,
+         "pos": 6,
+         "unknown": false
+        }
+       ],
+       "sets": [
+        [
+         6,
+         2
+        ],
+        [
+         5,
+         7
+        ],
+        [
+         10,
+         6
+        ]
+       ],
+       "wo": false,
+       "win": "home"
+      },
+      {
+       "home": [
+        {
+         "name": "Jan Beyler",
+         "lk": 22.4,
+         "pos": 3,
+         "unknown": false
+        },
+        {
+         "name": "Aeneas Troiannos",
+         "lk": 22,
+         "pos": 4,
+         "unknown": false
+        }
+       ],
+       "guest": [
+        {
+         "name": "Aaron Lawinger",
+         "lk": 9.4,
+         "pos": 2,
+         "unknown": false
+        },
+        {
+         "name": "Fynn Freyler",
+         "lk": 15.1,
+         "pos": 5,
+         "unknown": false
+        }
+       ],
+       "sets": [
+        [
+         0,
+         6
+        ],
+        [
+         1,
+         6
+        ]
+       ],
+       "wo": false,
+       "win": "guest"
+      },
+      {
+       "home": [
+        {
+         "name": "Spieler/in nicht anwesend",
+         "lk": null,
+         "pos": null,
+         "unknown": true
+        },
+        {
+         "name": "Spieler/in nicht anwesend",
+         "lk": null,
+         "pos": null,
+         "unknown": true
+        }
+       ],
+       "guest": [
+        {
+         "name": "Mats Sauer",
+         "lk": 14,
+         "pos": 3,
+         "unknown": false
+        },
+        {
+         "name": "Linus Reister",
+         "lk": 14,
+         "pos": 4,
+         "unknown": false
+        }
+       ],
+       "sets": [],
+       "wo": true,
+       "win": "guest"
+      }
+     ]
+    },
+    "12596113": {
+     "singles": [
+      {
+       "home": [
+        {
+         "name": "Nikolas Keck",
+         "lk": 7,
+         "pos": 1,
+         "unknown": false
+        }
+       ],
+       "guest": [
+        {
+         "name": "Lakshya Gupta",
+         "lk": 2.5,
+         "pos": 1,
+         "unknown": false
+        }
+       ],
+       "sets": [
+        [
+         1,
+         6
+        ],
+        [
+         0,
+         6
+        ]
+       ],
+       "wo": false,
+       "win": "guest"
+      },
+      {
+       "home": [
+        {
+         "name": "Luca Scheid",
+         "lk": 7.8,
+         "pos": 2,
+         "unknown": false
+        }
+       ],
+       "guest": [
+        {
+         "name": "Aaron Lawinger",
+         "lk": 9.4,
+         "pos": 2,
+         "unknown": false
+        }
+       ],
+       "sets": [
+        [
+         4,
+         6
+        ],
+        [
+         6,
+         4
+        ],
+        [
+         10,
+         6
+        ]
+       ],
+       "wo": false,
+       "win": "home"
+      },
+      {
+       "home": [
+        {
+         "name": "Moritz Borchert",
+         "lk": 7.8,
+         "pos": 3,
+         "unknown": false
+        }
+       ],
+       "guest": [
+        {
+         "name": "Mats Sauer",
+         "lk": 14,
+         "pos": 3,
+         "unknown": false
+        }
+       ],
+       "sets": [
+        [
+         6,
+         0
+        ],
+        [
+         6,
+         2
+        ]
+       ],
+       "wo": false,
+       "win": "home"
+      },
+      {
+       "home": [
+        {
+         "name": "Yannik Scheid",
+         "lk": 10.4,
+         "pos": 4,
+         "unknown": false
+        }
+       ],
+       "guest": [
+        {
+         "name": "Linus Reister",
+         "lk": 14,
+         "pos": 4,
+         "unknown": false
+        }
+       ],
+       "sets": [
+        [
+         6,
+         3
+        ],
+        [
+         6,
+         0
+        ]
+       ],
+       "wo": false,
+       "win": "home"
+      },
+      {
+       "home": [
+        {
+         "name": "Jonas Kaufmann",
+         "lk": 14.1,
+         "pos": 5,
+         "unknown": false
+        }
+       ],
+       "guest": [
+        {
+         "name": "Fynn Freyler",
+         "lk": 15.1,
+         "pos": 5,
+         "unknown": false
+        }
+       ],
+       "sets": [
+        [
+         4,
+         6
+        ],
+        [
+         2,
+         6
+        ]
+       ],
+       "wo": false,
+       "win": "guest"
+      },
+      {
+       "home": [
+        {
+         "name": "Florian Mathis",
+         "lk": 15.3,
+         "pos": 6,
+         "unknown": false
+        }
+       ],
+       "guest": [
+        {
+         "name": "Lenny Weinmann",
+         "lk": 15.4,
+         "pos": 6,
+         "unknown": false
+        }
+       ],
+       "sets": [
+        [
+         3,
+         6
+        ],
+        [
+         1,
+         6
+        ]
+       ],
+       "wo": false,
+       "win": "guest"
+      }
+     ],
+     "doubles": [
+      {
+       "home": [
+        {
+         "name": "Luca Scheid",
+         "lk": 7.8,
+         "pos": 2,
+         "unknown": false
+        },
+        {
+         "name": "Moritz Borchert",
+         "lk": 7.8,
+         "pos": 3,
+         "unknown": false
+        }
+       ],
+       "guest": [
+        {
+         "name": "Mats Sauer",
+         "lk": 14,
+         "pos": 3,
+         "unknown": false
+        },
+        {
+         "name": "Linus Reister",
+         "lk": 14,
+         "pos": 4,
+         "unknown": false
+        }
+       ],
+       "sets": [
+        [
+         3,
+         6
+        ],
+        [
+         6,
+         1
+        ],
+        [
+         10,
+         4
+        ]
+       ],
+       "wo": false,
+       "win": "home"
+      },
+      {
+       "home": [
+        {
+         "name": "Nikolas Keck",
+         "lk": 7,
+         "pos": 1,
+         "unknown": false
+        },
+        {
+         "name": "Jonas Kaufmann",
+         "lk": 14.1,
+         "pos": 5,
+         "unknown": false
+        }
+       ],
+       "guest": [
+        {
+         "name": "Lakshya Gupta",
+         "lk": 2.5,
+         "pos": 1,
+         "unknown": false
+        },
+        {
+         "name": "Lenny Weinmann",
+         "lk": 15.4,
+         "pos": 6,
+         "unknown": false
+        }
+       ],
+       "sets": [
+        [
+         0,
+         6
+        ],
+        [
+         1,
+         6
+        ]
+       ],
+       "wo": false,
+       "win": "guest"
+      },
+      {
+       "home": [
+        {
+         "name": "Yannik Scheid",
+         "lk": 10.4,
+         "pos": 4,
+         "unknown": false
+        },
+        {
+         "name": "Florian Mathis",
+         "lk": 15.3,
+         "pos": 6,
+         "unknown": false
+        }
+       ],
+       "guest": [
+        {
+         "name": "Aaron Lawinger",
+         "lk": 9.4,
+         "pos": 2,
+         "unknown": false
+        },
+        {
+         "name": "Fynn Freyler",
+         "lk": 15.1,
+         "pos": 5,
+         "unknown": false
+        }
+       ],
+       "sets": [
+        [
+         3,
+         6
+        ],
+        [
+         2,
+         6
+        ]
+       ],
+       "wo": false,
+       "win": "guest"
+      }
+     ]
+    },
+    "12596116": {
+     "singles": [
+      {
+       "home": [
+        {
+         "name": "Martin Kuhn",
+         "lk": 8,
+         "pos": 1,
+         "unknown": false
+        }
+       ],
+       "guest": [
+        {
+         "name": "Lakshya Gupta",
+         "lk": 2.5,
+         "pos": 1,
+         "unknown": false
+        }
+       ],
+       "sets": [
+        [
+         1,
+         6
+        ],
+        [
+         1,
+         6
+        ]
+       ],
+       "wo": false,
+       "win": "guest"
+      },
+      {
+       "home": [
+        {
+         "name": "Nico Runck",
+         "lk": 10,
+         "pos": 2,
+         "unknown": false
+        }
+       ],
+       "guest": [
+        {
+         "name": "Aaron Lawinger",
+         "lk": 9.4,
+         "pos": 2,
+         "unknown": false
+        }
+       ],
+       "sets": [
+        [
+         6,
+         0
+        ],
+        [
+         1,
+         6
+        ],
+        [
+         10,
+         5
+        ]
+       ],
+       "wo": false,
+       "win": "home"
+      },
+      {
+       "home": [
+        {
+         "name": "Tobias Waldmann",
+         "lk": 8,
+         "pos": 3,
+         "unknown": false
+        }
+       ],
+       "guest": [
+        {
+         "name": "Linus Reister",
+         "lk": 14,
+         "pos": 3,
+         "unknown": false
+        }
+       ],
+       "sets": [
+        [
+         6,
+         1
+        ],
+        [
+         6,
+         1
+        ]
+       ],
+       "wo": false,
+       "win": "home"
+      },
+      {
+       "home": [
+        {
+         "name": "Daniel Roth",
+         "lk": 9.3,
+         "pos": 4,
+         "unknown": false
+        }
+       ],
+       "guest": [
+        {
+         "name": "Lenny Weinmann",
+         "lk": 15.4,
+         "pos": 4,
+         "unknown": false
+        }
+       ],
+       "sets": [
+        [
+         6,
+         0
+        ],
+        [
+         7,
+         5
+        ]
+       ],
+       "wo": false,
+       "win": "home"
+      },
+      {
+       "home": [
+        {
+         "name": "Johannes Bentz",
+         "lk": 9.6,
+         "pos": 5,
+         "unknown": false
+        }
+       ],
+       "guest": [
+        {
+         "name": "Simon Kauf",
+         "lk": 21.5,
+         "pos": 5,
+         "unknown": false
+        }
+       ],
+       "sets": [
+        [
+         6,
+         1
+        ],
+        [
+         6,
+         3
+        ]
+       ],
+       "wo": false,
+       "win": "home"
+      },
+      {
+       "home": [
+        {
+         "name": "Oliver Neumann",
+         "lk": 18.6,
+         "pos": 6,
+         "unknown": false
+        }
+       ],
+       "guest": [
+        {
+         "name": "Jannis Heintz",
+         "lk": 23.1,
+         "pos": 6,
+         "unknown": false
+        }
+       ],
+       "sets": [
+        [
+         6,
+         1
+        ],
+        [
+         7,
+         5
+        ]
+       ],
+       "wo": false,
+       "win": "home"
+      }
+     ],
+     "doubles": [
+      {
+       "home": [
+        {
+         "name": "Nico Runck",
+         "lk": 10,
+         "pos": 2,
+         "unknown": false
+        },
+        {
+         "name": "Peter Eck",
+         "lk": 9.1,
+         "pos": 4,
+         "unknown": false
+        }
+       ],
+       "guest": [
+        {
+         "name": "Lakshya Gupta",
+         "lk": 2.5,
+         "pos": 1,
+         "unknown": false
+        },
+        {
+         "name": "Lenny Weinmann",
+         "lk": 15.4,
+         "pos": 4,
+         "unknown": false
+        }
+       ],
+       "sets": [
+        [
+         1,
+         6
+        ],
+        [
+         1,
+         6
+        ]
+       ],
+       "wo": false,
+       "win": "guest"
+      },
+      {
+       "home": [
+        {
+         "name": "Martin Kuhn",
+         "lk": 8,
+         "pos": 1,
+         "unknown": false
+        },
+        {
+         "name": "Oliver Neumann",
+         "lk": 18.6,
+         "pos": 6,
+         "unknown": false
+        }
+       ],
+       "guest": [
+        {
+         "name": "Aaron Lawinger",
+         "lk": 9.4,
+         "pos": 2,
+         "unknown": false
+        },
+        {
+         "name": "Linus Reister",
+         "lk": 14,
+         "pos": 3,
+         "unknown": false
+        }
+       ],
+       "sets": [
+        [
+         2,
+         6
+        ],
+        [
+         2,
+         6
+        ]
+       ],
+       "wo": false,
+       "win": "guest"
+      },
+      {
+       "home": [
+        {
+         "name": "Daniel Roth",
+         "lk": 9.3,
+         "pos": 5,
+         "unknown": false
+        },
+        {
+         "name": "Tobias Waldmann",
+         "lk": 8,
+         "pos": 3,
+         "unknown": false
+        }
+       ],
+       "guest": [
+        {
+         "name": "Simon Kauf",
+         "lk": 21.5,
+         "pos": 5,
+         "unknown": false
+        },
+        {
+         "name": "Jannis Heintz",
+         "lk": 23.1,
+         "pos": 6,
+         "unknown": false
+        }
+       ],
+       "sets": [
+        [
+         6,
+         0
+        ],
+        [
+         6,
+         1
+        ]
+       ],
+       "wo": false,
+       "win": "home"
+      }
+     ]
+    },
+    "12596160": {
+     "singles": [
+      {
+       "home": [
+        {
+         "name": "Dennis Koch",
+         "lk": 6.1,
+         "pos": 1,
+         "unknown": false
+        }
+       ],
+       "guest": [
+        {
+         "name": "Lakshya Gupta",
+         "lk": 2.5,
+         "pos": 1,
+         "unknown": false
+        }
+       ],
+       "sets": [
+        [
+         1,
+         6
+        ],
+        [
+         1,
+         6
+        ]
+       ],
+       "wo": false,
+       "win": "guest"
+      },
+      {
+       "home": [
+        {
+         "name": "Patrick Goebes",
+         "lk": 6.9,
+         "pos": 2,
+         "unknown": false
+        }
+       ],
+       "guest": [
+        {
+         "name": "Michael Betz",
+         "lk": 6.2,
+         "pos": 2,
+         "unknown": false
+        }
+       ],
+       "sets": [
+        [
+         6,
+         2
+        ],
+        [
+         6,
+         4
+        ]
+       ],
+       "wo": false,
+       "win": "home"
+      },
+      {
+       "home": [
+        {
+         "name": "Christian Weidler",
+         "lk": 8.4,
+         "pos": 3,
+         "unknown": false
+        }
+       ],
+       "guest": [
+        {
+         "name": "Aaron Lawinger",
+         "lk": 9.4,
+         "pos": 3,
+         "unknown": false
+        }
+       ],
+       "sets": [
+        [
+         6,
+         2
+        ],
+        [
+         6,
+         1
+        ]
+       ],
+       "wo": false,
+       "win": "home"
+      },
+      {
+       "home": [
+        {
+         "name": "Michael Kipper",
+         "lk": 9.1,
+         "pos": 4,
+         "unknown": false
+        }
+       ],
+       "guest": [
+        {
+         "name": "Gerd Jegodzinski",
+         "lk": 9.5,
+         "pos": 4,
+         "unknown": false
+        }
+       ],
+       "sets": [
+        [
+         6,
+         1
+        ],
+        [
+         5,
+         7
+        ],
+        [
+         10,
+         12
+        ]
+       ],
+       "wo": false,
+       "win": "guest"
+      },
+      {
+       "home": [
+        {
+         "name": "Niklas Bouquet",
+         "lk": 9.8,
+         "pos": 5,
+         "unknown": false
+        }
+       ],
+       "guest": [
+        {
+         "name": "Fynn Freyler",
+         "lk": 15.1,
+         "pos": 5,
+         "unknown": false
+        }
+       ],
+       "sets": [
+        [
+         6,
+         1
+        ],
+        [
+         6,
+         0
+        ]
+       ],
+       "wo": false,
+       "win": "home"
+      },
+      {
+       "home": [
+        {
+         "name": "Silas Paltz",
+         "lk": 14.9,
+         "pos": 6,
+         "unknown": false
+        }
+       ],
+       "guest": [
+        {
+         "name": "Lenny Weinmann",
+         "lk": 15.4,
+         "pos": 6,
+         "unknown": false
+        }
+       ],
+       "sets": [
+        [
+         6,
+         3
+        ],
+        [
+         3,
+         6
+        ],
+        [
+         7,
+         10
+        ]
+       ],
+       "wo": false,
+       "win": "guest"
+      }
+     ],
+     "doubles": [
+      {
+       "home": [
+        {
+         "name": "Dennis Koch",
+         "lk": 6.1,
+         "pos": 1,
+         "unknown": false
+        },
+        {
+         "name": "Patrick Goebes",
+         "lk": 6.9,
+         "pos": 2,
+         "unknown": false
+        }
+       ],
+       "guest": [
+        {
+         "name": "Lakshya Gupta",
+         "lk": 2.5,
+         "pos": 1,
+         "unknown": false
+        },
+        {
+         "name": "Lenny Weinmann",
+         "lk": 15.4,
+         "pos": 6,
+         "unknown": false
+        }
+       ],
+       "sets": [
+        [
+         5,
+         7
+        ],
+        [
+         2,
+         6
+        ]
+       ],
+       "wo": false,
+       "win": "guest"
+      },
+      {
+       "home": [
+        {
+         "name": "Michael Kipper",
+         "lk": 9.1,
+         "pos": 4,
+         "unknown": false
+        },
+        {
+         "name": "Niklas Bouquet",
+         "lk": 9.8,
+         "pos": 5,
+         "unknown": false
+        }
+       ],
+       "guest": [
+        {
+         "name": "Jens Becker",
+         "lk": 7,
+         "pos": 2,
+         "unknown": false
+        },
+        {
+         "name": "Fynn Freyler",
+         "lk": 15.1,
+         "pos": 5,
+         "unknown": false
+        }
+       ],
+       "sets": [
+        [
+         1,
+         6
+        ],
+        [
+         4,
+         6
+        ]
+       ],
+       "wo": false,
+       "win": "guest"
+      },
+      {
+       "home": [
+        {
+         "name": "Christian Weidler",
+         "lk": 8.4,
+         "pos": 3,
+         "unknown": false
+        },
+        {
+         "name": "Steffen Benoit",
+         "lk": 10.2,
+         "pos": 6,
+         "unknown": false
+        }
+       ],
+       "guest": [
+        {
+         "name": "Aaron Lawinger",
+         "lk": 9.4,
+         "pos": 3,
+         "unknown": false
+        },
+        {
+         "name": "Gerd Jegodzinski",
+         "lk": 9.5,
+         "pos": 4,
+         "unknown": false
+        }
+       ],
+       "sets": [
+        [
+         7,
+         6
+        ],
+        [
+         6,
+         2
+        ]
+       ],
+       "wo": false,
+       "win": "home"
+      }
+     ]
+    }
+   }
+  }
+ ],
+ "errors": []
+}

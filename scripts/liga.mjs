@@ -17,7 +17,7 @@ async function get(path) {
       const r = await fetch(url, { headers: { 'User-Agent': 'athletic-app liga import (personal use, 1x daily)' } });
       if (r.ok) { await sleep(700); return await r.text() }
       if (r.status === 404) throw new Error('404 ' + url);
-    } catch (e) { if (i === 2 || /^404/.test(e.message)) throw e }
+    } catch (e) { if (e.cause) e.message += ' (' + (e.cause.code || e.cause.message) + ')'; if (i === 2 || /^404/.test(e.message)) throw e }
     await sleep(2000 * (i + 1));
   }
   throw new Error('failed ' + url);
